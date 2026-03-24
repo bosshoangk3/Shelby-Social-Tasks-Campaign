@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shelby Social Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🐺 Shelby Tasks</h1>
+
+  <div class="task" onclick="completeTask(0)">
+    <span>Follow Twitter</span>
+    <span id="t0">❌</span>
+  </div>
+
+  <div class="task" onclick="completeTask(1)">
+    <span>Retweet Post</span>
+    <span id="t1">❌</span>
+  </div>
+
+  <div class="task" onclick="completeTask(2)">
+    <span>Join Discord</span>
+    <span id="t2">❌</span>
+  </div>
+
+  <div class="task" onclick="completeTask(3)">
+    <span>Join Telegram</span>
+    <span id="t3">❌</span>
+  </div>
+
+  <div class="task" onclick="completeTask(4)">
+    <span>Send Message</span>
+    <span id="t4">❌</span>
+  </div>
+
+  <p id="progress">Progress: 0/5</p>
+
+  <button id="claimBtn" disabled onclick="claim()">Claim Reward</button>
+
+  <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
